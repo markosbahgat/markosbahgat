@@ -1,38 +1,42 @@
-### Hi there, I'm [MARKOS BAHGAT](https://markosbahgat.com)👋
+# Hi, I'm Markos Armanious 👋
 
-## I'm A Senior Front End Developer with 8 years of experience.!
+**Front-End Team Lead** — I build fast, reliable web and mobile products with React, Next.js, React Native and TypeScript, and I help teams ship them with confidence.
 
-- 🔭 I’m currently working as a Senior Front End In Alrajhi Bank (Remotly).
-- 🌱 I’m currently Practicing and building Front End Projects using Angular and Vuejs.
-- 🤔 I’m looking for a Full time Job as a Senior Front End (Hybrid - Remote - Onsite).
-- 📫 How to reach me: Email => markos.bahgat@gmail.com, mobile => +201286993320
-- 👯 I’m looking to collaborate with other Mobile and web developers.
+For almost 8 years I've worked on banking, telecom and ed-tech products, including apps that reached 500K users.
 
-<hr/>
+- 🏦 **Now:** Front-End Team Lead at **Al Rajhi Bank**
+- 📱 **Before:** Senior React Native Developer at **du** · Senior Frontend Developer at **Tatweer Educational Technologies**
+- 🍽️ **Building:** [**MB ALFA**](https://www.mbalfa.com) — an AI-powered, multi-tenant SaaS that runs restaurants and cafés. Every trial sign-up automatically gets its own database and its own deployment.
+- 🧑‍🏫 **Mentoring:** former Software Engineering Instructor at Tawwr Coding School
 
+## What I focus on
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=markosbahgat&show_icons=true)  
+- **Frontend architecture**: monorepos, clear module boundaries, SSR/SSG with Next.js
+- **Design systems**: shared component libraries for web and mobile
+- **React Native at scale**: performance, navigation, release pipelines
+- **Quality**: Jest, Playwright, Cypress, CI/CD and a healthy code-review culture
 
+## Tech
 
-### Connect with me :
+**Languages:** TypeScript · JavaScript
+**Web:** React · Next.js · Redux Toolkit · TanStack Query · Tailwind CSS
+**Mobile:** React Native · Expo
+**Backend:** Node.js · MongoDB · REST · GraphQL
+**Tooling:** Turborepo · pnpm · Vite · GitHub Actions · Vercel
 
+## Featured work
 
-[<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/linkedin.svg' alt='linkedin' height='40'>](https://www.linkedin.com/in/markos-bahgat-9a7178216//) 
-[<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/github.svg' alt='github' height='40'>](https://github.com/markosbahgat)
-[<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/facebook.svg' alt='facebook' height='40'>](https://www.facebook.com/markos.bahgat.376)
-[<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/icloud.svg' alt='website' height='40'>](http://markosbahgat.com)  
+| Project | What it shows |
+|---|---|
+| [**TaskFlow**](https://github.com/markosbahgat/task-management) | Kanban and list workspace in a Turborepo monorepo: React 19, strict TypeScript, TanStack Query, drag-and-drop, English/Arabic with full RTL. [Live demo →](https://web-mb-alfas-projects.vercel.app) |
+| [**AI Chat Assistant**](https://github.com/markosbahgat/ai-chat-assistant) | Streaming LLM chat with voice input and output, light/dark themes and token tracking. |
+| [**Palm**](https://github.com/markosbahgat/PalmMobileApp) | Full-stack ordering system: [Expo mobile app](https://github.com/markosbahgat/PalmMobileApp), [React admin portal](https://github.com/markosbahgat/PalmAdminPortal) and [Node.js + MongoDB API](https://github.com/markosbahgat/PalmBackendServer). |
+| [**Garage Hero**](https://github.com/markosbahgat/Garage-Hero) | Finance dashboard built to a Figma spec: OTP login, metrics, filterable invoices and charts with Next.js. [Live demo →](https://garage-hero-nine.vercel.app) |
 
+> Most of my professional work lives in private company repositories. I'm happy to walk through architecture decisions and code in a conversation.
 
-<hr/>
+## Get in touch
 
-
-### Hire Me As A Freelancer:
-
-
-[<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/fiverr.svg' alt='fiverr' height='40' margin="30px">](https://www.fiverr.com/markosbahgat)  [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/upwork.svg' alt='upwork' height='40'>](https://www.upwork.com/freelancers/~01672fd6bb0789ff71) 
-
-
-
-
-
-
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-markosbahgat-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/markosbahgat)
+[![Website](https://img.shields.io/badge/Website-markos--bahgat.com-111111?logo=googlechrome&logoColor=white)](https://www.markos-bahgat.com)
+[![Email](https://img.shields.io/badge/Email-markos.bahgat%40gmail.com-EA4335?logo=gmail&logoColor=white)](mailto:markos.bahgat@gmail.com)
