@@ -6,7 +6,6 @@ For almost 8 years I've worked on banking, telecom and ed-tech products, includi
 
 - 🏦 **Now:** Front-End Team Lead at **Al Rajhi Bank**
 - 📱 **Before:** Senior React Native Developer at **du** · Senior Frontend Developer at **Tatweer Educational Technologies**
-- 🍽️ **Building:** [**MB ALFA**](https://www.mbalfa.com) — an AI-powered, multi-tenant SaaS that runs restaurants and cafés. Every trial sign-up automatically gets its own database and its own deployment.
 - 🧑‍🏫 **Mentoring:** former Software Engineering Instructor at Tawwr Coding School
 
 ## What I focus on
