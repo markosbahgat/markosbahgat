@@ -18,11 +18,11 @@ For almost 8 years I've worked on banking, telecom and ed-tech products, includi
 
 ## Tech
 
-**Languages:** TypeScript · JavaScript
-**Web:** React · Next.js · Redux Toolkit · TanStack Query · Tailwind CSS
-**Mobile:** React Native · Expo
-**Backend:** Node.js · MongoDB · REST · GraphQL
-**Tooling:** Turborepo · pnpm · Vite · GitHub Actions · Vercel
+- **Languages:** TypeScript · JavaScript
+- **Web:** React · Next.js · Redux Toolkit · TanStack Query · Tailwind CSS
+- **Mobile:** React Native · Expo
+- **Backend:** Node.js · MongoDB · REST · GraphQL
+- **Tooling:** Turborepo · pnpm · Vite · GitHub Actions · Vercel
 
 ## Featured work
 
